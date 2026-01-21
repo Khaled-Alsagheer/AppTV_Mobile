@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # apptv
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# AppTV_Mobile
+>>>>>>> 02aaa07c5c6c1eae1f7b69c964daf298ccd7f1f4
