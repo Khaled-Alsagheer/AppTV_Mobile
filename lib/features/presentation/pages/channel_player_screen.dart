@@ -42,11 +42,11 @@ class _ChannelPlayerScreenState extends State<ChannelPlayerScreen> {
       fit: BoxFit.contain,
       aspectRatio: 16 / 9,
       handleLifecycle: true,
-      // إعدادات التدوير التلقائي عند الضغط على زر ملء الشاشة
+
       fullScreenByDefault: false,
       allowedScreenSleep: false,
       controlsConfiguration: BetterPlayerControlsConfiguration(
-        showControls: false, // نستخدم واجهتنا المخصصة
+        showControls: false,
         enableQualities: true,
       ),
     );
